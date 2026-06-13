@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2C4B1ED11A844BE427EA9835 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBAC96540857C7DF2522EF9 /* WaveformView.swift */; };
+		381DCD1E740B812B2A6B6963 /* Palettes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C315444D3454925044041D1F /* Palettes.swift */; };
+		79909AC6C5B25E5097F48E18 /* BleedOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9784B3954507483ECD7493DA /* BleedOverlay.swift */; };
+		8C947225C99CF0693776EA47 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 445A9D88DDC0E924E0178B63 /* ContentView.swift */; };
+		8F674AB13C4A611DE24DF066 /* AudioCapturePermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A0E4ABADA75DFFD1DFDAAA /* AudioCapturePermission.swift */; };
+		B0BCEF968285E49859BFDDA3 /* AuroraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB3719991A6FFE9C5EE651F /* AuroraApp.swift */; };
+		BC4970084B7B385E1B91FF1D /* Aurora.metal in Sources */ = {isa = PBXBuildFile; fileRef = C4C4CB79B643A8046AE7C50F /* Aurora.metal */; };
+		D6518FF28F47E8C0AEC90C4F /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC5FE94FD6B70A8699543F63 /* CoreAudio.framework */; };
+		DC0C7B74D3D8DEC5A5512425 /* AudioCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2706B51E3AE702674733D17B /* AudioCaptureService.swift */; };
+		F76E60F2A480339FFF5B54E3 /* AudioTapBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 61A38701329D1F4F0226D1B8 /* AudioTapBridge.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2706B51E3AE702674733D17B /* AudioCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCaptureService.swift; sourceTree = "<group>"; };
+		445A9D88DDC0E924E0178B63 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4CBAC96540857C7DF2522EF9 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		61A38701329D1F4F0226D1B8 /* AudioTapBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AudioTapBridge.m; sourceTree = "<group>"; };
+		7D94EBBF7CB776918EA05011 /* Aurora-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Aurora-Bridging-Header.h"; sourceTree = "<group>"; };
+		9784B3954507483ECD7493DA /* BleedOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleedOverlay.swift; sourceTree = "<group>"; };
+		A078D712EDB91254FB4C65EB /* Aurora.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Aurora.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AADC563D80995D808A6C7C77 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C315444D3454925044041D1F /* Palettes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palettes.swift; sourceTree = "<group>"; };
+		C4C4CB79B643A8046AE7C50F /* Aurora.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Aurora.metal; sourceTree = "<group>"; };
+		C7A0E4ABADA75DFFD1DFDAAA /* AudioCapturePermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCapturePermission.swift; sourceTree = "<group>"; };
+		CCB3719991A6FFE9C5EE651F /* AuroraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuroraApp.swift; sourceTree = "<group>"; };
+		CEF69F523660F2537660852C /* AudioTapBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AudioTapBridge.h; sourceTree = "<group>"; };
+		FC5FE94FD6B70A8699543F63 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B7CD137DBC01056BAD3E045E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6518FF28F47E8C0AEC90C4F /* CoreAudio.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000AB1D6A3A873FB102548D0 /* Aurora */ = {
+			isa = PBXGroup;
+			children = (
+				7D94EBBF7CB776918EA05011 /* Aurora-Bridging-Header.h */,
+				CCB3719991A6FFE9C5EE651F /* AuroraApp.swift */,
+				445A9D88DDC0E924E0178B63 /* ContentView.swift */,
+				AADC563D80995D808A6C7C77 /* Info.plist */,
+				C315444D3454925044041D1F /* Palettes.swift */,
+				AD760CF7D5B4E4F3C189FD2D /* Audio */,
+				2B14F336A75E2221479747BA /* Visualizer */,
+			);
+			path = Aurora;
+			sourceTree = "<group>";
+		};
+		2B14F336A75E2221479747BA /* Visualizer */ = {
+			isa = PBXGroup;
+			children = (
+				C4C4CB79B643A8046AE7C50F /* Aurora.metal */,
+				9784B3954507483ECD7493DA /* BleedOverlay.swift */,
+				4CBAC96540857C7DF2522EF9 /* WaveformView.swift */,
+			);
+			path = Visualizer;
+			sourceTree = "<group>";
+		};
+		829622D1999AC5BF17B88CCF = {
+			isa = PBXGroup;
+			children = (
+				000AB1D6A3A873FB102548D0 /* Aurora */,
+				9B14FB8029F70BDB50B56D97 /* Frameworks */,
+				BB330B0362CF6776AF1A98BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9B14FB8029F70BDB50B56D97 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FC5FE94FD6B70A8699543F63 /* CoreAudio.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AD760CF7D5B4E4F3C189FD2D /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				C7A0E4ABADA75DFFD1DFDAAA /* AudioCapturePermission.swift */,
+				2706B51E3AE702674733D17B /* AudioCaptureService.swift */,
+				CEF69F523660F2537660852C /* AudioTapBridge.h */,
+				61A38701329D1F4F0226D1B8 /* AudioTapBridge.m */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		BB330B0362CF6776AF1A98BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A078D712EDB91254FB4C65EB /* Aurora.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42A5C0E29A2F7401AE1DAAA6 /* Aurora */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 111A2FF3D7DAB9D1609BBB2E /* Build configuration list for PBXNativeTarget "Aurora" */;
+			buildPhases = (
+				11EAC339E4E4F6AC6B9348CE /* Sources */,
+				B7CD137DBC01056BAD3E045E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Aurora;
+			packageProductDependencies = (
+			);
+			productName = Aurora;
+			productReference = A078D712EDB91254FB4C65EB /* Aurora.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5D86FCEB22D9DBE7ED24A12 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					42A5C0E29A2F7401AE1DAAA6 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4502CB802A610543D6772484 /* Build configuration list for PBXProject "Aurora" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 829622D1999AC5BF17B88CCF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB330B0362CF6776AF1A98BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42A5C0E29A2F7401AE1DAAA6 /* Aurora */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11EAC339E4E4F6AC6B9348CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F674AB13C4A611DE24DF066 /* AudioCapturePermission.swift in Sources */,
+				DC0C7B74D3D8DEC5A5512425 /* AudioCaptureService.swift in Sources */,
+				F76E60F2A480339FFF5B54E3 /* AudioTapBridge.m in Sources */,
+				BC4970084B7B385E1B91FF1D /* Aurora.metal in Sources */,
+				B0BCEF968285E49859BFDDA3 /* AuroraApp.swift in Sources */,
+				79909AC6C5B25E5097F48E18 /* BleedOverlay.swift in Sources */,
+				8C947225C99CF0693776EA47 /* ContentView.swift in Sources */,
+				381DCD1E740B812B2A6B6963 /* Palettes.swift in Sources */,
+				2C4B1ED11A844BE427EA9835 /* WaveformView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C1E5F4AFD65F1B0AFE1D062 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Aurora/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Aurora;
+				PRODUCT_NAME = Aurora;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "Aurora/Aurora-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		2967E9A58039FB84E2761D2F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		33DDB0444D16B491378E71CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DFB13FE38B46E973567AB156 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Aurora/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Aurora;
+				PRODUCT_NAME = Aurora;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "Aurora/Aurora-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		111A2FF3D7DAB9D1609BBB2E /* Build configuration list for PBXNativeTarget "Aurora" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DFB13FE38B46E973567AB156 /* Debug */,
+				0C1E5F4AFD65F1B0AFE1D062 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4502CB802A610543D6772484 /* Build configuration list for PBXProject "Aurora" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33DDB0444D16B491378E71CF /* Debug */,
+				2967E9A58039FB84E2761D2F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F5D86FCEB22D9DBE7ED24A12 /* Project object */;
+}
